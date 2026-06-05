@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio | Creative Full-Stack Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">&lt;DEV<span>.CORE</span>/&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="cyber-badge">SYSTEM: READY</div>
+            <h1>Hi, I am <span class="gradient-text">Abdul Jabbar</span></h1>
+            <h2>I build <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p>A Full-Stack Developer specializing in crafting high-performance, visually stunning digital architectures. Merging clean engineering with cutting-edge UI/UX.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Architectural Concepts</h2>
+        <div class="grid-container" id="dynamic-projects-grid">
+            
+            <div class="project-card glass-panel">
+                <div class="project-image img-neural">
+                    <div class="tech-stack-tags">
+                        <span>Next.js</span>
+                        <span>Python</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Cognitive Stream Engine</h3>
+                    <p>A high-throughput server architecture engineered for parsing asynchronous multi-threaded data pipelines with automated pattern recognition layouts.</p>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel">
+                <div class="project-image img-crypto">
+                    <div class="tech-stack-tags">
+                        <span>TypeScript</span>
+                        <span>WebSockets</span>
+                        <span>Node.js</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Aether Cryptographic Gateway</h3>
+                    <p>An end-to-end decentralized communication matrix leveraging modern cryptographic security handshakes and distributed ledger node validation.</p>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel">
+                <div class="project-image img-cloud">
+                    <div class="tech-stack-tags">
+                        <span>Docker</span>
+                        <span>GraphQL</span>
+                        <span>AWS</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Nexus Cloud Orchestrator</h3>
+                    <p>An automated container deployment supervisor designed to optimize microservice cluster scaling, telemetry metrics, and load routing.</p>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel">
+                <div class="project-image img-galaxy">
+                    <div class="tech-stack-tags">
+                        <span>React Pro</span>
+                        <span>Tailwind</span>
+                        <span>Three.js</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Astrévo Galaxy Dashboard</h3>
+                    <p>A premium dark-mode operational grid tracking physical assets, spatial micro-movements, and telemetry logs via interactive analytical charts.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">Technical Matrix</h2>
+        <div class="skills-grid">
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-code text-cyan"></i> Frontend</h3>
+                <ul>
+                    <li>HTML5 / CSS3 / ES6+ JavaScript</li>
+                    <li>React.js / Next.js Frameworks</li>
+                    <li>Tailwind CSS & SASS Architecture</li>
+                </ul>
+            </div>
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-terminal text-purple"></i> Backend & DB</h3>
+                <ul>
+                    <li>Node.js / Express Ecosystem</li>
+                    <li>RESTful & GraphQL API Engineering</li>
+                    <li>PostgreSQL / MongoDB Design</li>
+                </ul>
+            </div>
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-layer-group text-blue"></i> Systems & DevOps</h3>
+                <ul>
+                    <li>Docker Containerization & CI/CD</li>
+                    <li>AWS / Vercel Cloud Architecture</li>
+                    <li>Git Version Control & Security Best Practices</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Initiate Connection</h2>
+        <div class="contact-container glass-panel">
+            <form id="contact-form" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label for="name">Identifier (Name)</label>
+                    <input type="text" id="name" required placeholder="John">
+                </div>
+                <div class="form-group">
+                    <label for="email">Secure Routing Address (Email)</label>
+                    <input type="email" id="email" required placeholder="john06@gmail.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Transmission Payload (Message)</label>
+                    <textarea id="message" rows="5" required placeholder="Type your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Transmit Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Abdul Jabbar. Built with raw precision.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
